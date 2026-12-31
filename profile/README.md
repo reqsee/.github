@@ -15,3 +15,6 @@ Reqsee is a free Android app that shows the requests of the apps on your phone, 
 </picture>
 
 It isn't out yet. The app and its code, under the GPL-3.0, will be here when it is.
+
+- **News:** [the channel on Telegram](https://t.me/reqseeapp) says when it's out.
+- **Questions and ideas:** [the chat on Telegram](https://t.me/reqseechat).
